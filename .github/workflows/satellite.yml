@@ -1,0 +1,61 @@
+name: Update the satellite scan
+
+on:
+  schedule:
+    - cron: '17 15 * * *'  # 23:17 in Beijing
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/satellite.yml'
+      - 'scripts/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-satellite
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    if: >-
+      github.repository == 'YufeiWang-cn/YufeiWang-cn' &&
+      github.event.repository.visibility == 'public' &&
+      github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: Fetch the public contribution calendar
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/fetch-calendar.cjs grid.json
+
+      - name: Draw the light and dark maps
+        shell: bash
+        run: |
+          node scripts/scan.cjs grid.json
+          for file in assets/scan-{day,night}{,-still}.svg; do
+            test -s "$file" && test ! -L "$file" || exit 1
+            grep -q '<svg' "$file"
+            grep -q '</svg>' "$file"
+          done
+
+      - name: Publish only updated artwork
+        shell: bash
+        run: |
+          files=(assets/scan-{day,night}{,-still}.svg)
+          git add -- "${files[@]}"
+          if git diff --cached --quiet -- "${files[@]}"; then
+            echo 'The scan is already up to date.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh the satellite contribution scan' -- "${files[@]}"
+          git push origin "HEAD:$GITHUB_REF"

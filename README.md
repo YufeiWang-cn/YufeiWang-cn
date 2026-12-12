@@ -1,0 +1,161 @@
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/beijing-night-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/beijing-day-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/beijing-night.svg">
+  <img src="./assets/beijing-day.svg" alt="Hello, world! I'm Yufei Wang. A satellite scans the Beijing skyline." width="100%">
+</picture>
+
+## <img src="./assets/cap.svg" width="26" alt=""> About me
+
+I'm **Yufei Wang**, a master's student in Computer Science and Technology at **Beijing University of Technology (BJUT)** in Beijing, China.
+
+I study **hyperspectral image classification** in **remote sensing**. Each pixel captures light at many wavelengths. I use those patterns to tell trees, water and soil apart.
+
+## <img src="./assets/quiz-pad.svg" width="26" alt=""> Guess the pixel
+
+Three rounds of remote sensing. Open an answer for a hint or the solution.
+
+<details open>
+<summary><strong>01 · The mystery pixel</strong></summary>
+
+Which surface best matches this spectrum?
+
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/quiz-1-small-night.svg">
+  <source media="(max-width: 640px)" srcset="./assets/quiz-1-small-day.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/quiz-1-night.svg">
+  <img src="./assets/quiz-1-day.svg" width="100%" alt="Low reflectance in visible light, a small peak at 550 nm and a sharp rise from 700 to 750 nm. Reflectance stays high into the near infrared.">
+</picture>
+
+<details>
+<summary><strong>A</strong> &nbsp; Open water</summary>
+
+Clear water absorbs most near-infrared light. This curve stays high after 750 nm. Try another surface.
+
+</details>
+
+<details>
+<summary><strong>B</strong> &nbsp; Green vegetation</summary>
+
+**You found the red edge!** Chlorophyll absorbs red light, while the inside of a leaf scatters near-infrared light. That sharp rise is a clue to green leaves.
+
+</details>
+
+<details>
+<summary><strong>C</strong> &nbsp; Bare soil</summary>
+
+Dry soil often reflects more light at longer wavelengths, but its curve usually rises more gradually. Look again at the sudden jump around 700 nm.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>02 · Three signals</strong></summary>
+
+A satellite passes over a lake. Which curve is most likely to come from clear, deep water?
+
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/quiz-2-small-night.svg">
+  <source media="(max-width: 640px)" srcset="./assets/quiz-2-small-day.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/quiz-2-night.svg">
+  <img src="./assets/quiz-2-day.svg" width="100%" alt="Curve A rises sharply at 700 nm, curve B climbs gradually and curve C drops close to zero in the near infrared.">
+</picture>
+
+<details>
+<summary><strong>A</strong> &nbsp; The sharp jump</summary>
+
+This shape should look familiar from round one. Look for a curve that stays low in the near infrared.
+
+</details>
+
+<details>
+<summary><strong>B</strong> &nbsp; The steady climb</summary>
+
+This gradual rise fits dry soil better. Check which curve nearly disappears past 700 nm.
+
+</details>
+
+<details>
+<summary><strong>C</strong> &nbsp; The fading signal</summary>
+
+**You found the lake!** Clear, deep water absorbs most near-infrared light, so very little returns to the sensor.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>03 · The shoreline</strong></summary>
+
+Pixel X spans water and leaves. Assume its reflectance is the area-weighted average of the two. What fraction of the pixel is covered by leaves?
+
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/quiz-3-small-night.svg">
+  <source media="(max-width: 640px)" srcset="./assets/quiz-3-small-day.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/quiz-3-night.svg">
+  <img src="./assets/quiz-3-day.svg" width="100%" alt="At 800 nm, leaves reflect 50 percent, water reflects 2 percent and pixel X reflects 38 percent.">
+</picture>
+
+<details>
+<summary><strong>A</strong> &nbsp; 75% leaves</summary>
+
+**You solved the mixed pixel!** Subtract the water signal and divide by the gap between the two surfaces. The leaf fraction is (38 − 2) ÷ (50 − 2) = 75%.
+
+<img src="./assets/quiz-medal.svg" width="56" alt="Earth observation medal">
+
+</details>
+
+<details>
+<summary><strong>B</strong> &nbsp; 50% leaves</summary>
+
+An even split would give (50% + 2%) ÷ 2 = 26%. Pixel X reflects more light than that.
+
+</details>
+
+<details>
+<summary><strong>C</strong> &nbsp; 25% leaves</summary>
+
+A quarter leaves and three quarters water would reflect 14%. Pixel X is much closer to the leaf signal.
+
+</details>
+
+</details>
+
+<sub>Illustrative data · <a href="https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/MTBS_Fire/data/baer/spectral_reflectivity_overview2.pdf#page=2">USGS spectral curves</a> · <a href="https://lpdaac.usgs.gov/documents/113/MOD44B_ATBD.pdf#page=65">Mixing model</a></sub>
+
+## <img src="./assets/terminal.svg" width="26" alt=""> Side projects
+
+<p>
+  <img src="./assets/desktop.svg" align="left" width="50" alt="">
+  <strong><a href="https://github.com/YufeiWang-cn/bjut-yanxiaobei-codex-pet">YanXiaoBei · 燕小北</a></strong> &nbsp; <code>WPF</code> <code>Electron</code><br>
+  A desktop pet that tracks Codex tasks and quota. <a href="https://github.com/YufeiWang-cn/bjut-yanxiaobei-codex-pet/blob/main/docs/PREVIEW.md">See it in action →</a>
+</p>
+
+<p>
+  <img src="./assets/agent.svg" align="left" width="50" alt="">
+  <strong><a href="https://github.com/YufeiWang-cn/agent">DeepSeek Agent</a></strong> &nbsp; <code>Python</code> <code>SQLite</code><br>
+  A command-line agent with memory and tools. <a href="https://github.com/YufeiWang-cn/agent/blob/master_wyf/docs/career.md">Résumé coach guide →</a>
+</p>
+
+## <img src="./assets/satellite.svg" alt="" width="26"> Satellite scan
+
+Each tile is one day on GitHub. As the satellite passes, more contributions mean higher ground, from open water to snowy peaks.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/scan-night-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/scan-day-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/scan-night.svg">
+  <img src="./assets/scan-day.svg" width="100%" alt="My GitHub contribution calendar. Weeks run from left to right. Water, sand, grassland, forest and mountains represent increasing levels of activity.">
+</picture>
+
+## <img src="./assets/phones.svg" width="26" alt=""> After hours
+
+Away from my desk, I like listening to music and going for runs.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/run-night-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/run-day-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/run-night.svg">
+  <img src="./assets/run-day.svg" alt="A pixel runner with headphones jogging through a park." width="100%">
+</picture>
