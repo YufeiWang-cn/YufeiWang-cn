@@ -2,7 +2,7 @@ name: Update the satellite scan
 
 on:
   schedule:
-    - cron: '17 15 * * *'  # 23:17 in Beijing
+    - cron: '0 16 * * *'  # 16:00 UTC = 00:00 in Beijing
   workflow_dispatch:
   push:
     paths:
