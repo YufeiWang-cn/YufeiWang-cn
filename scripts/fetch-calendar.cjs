@@ -46,7 +46,8 @@ function calendarFor(payload, owner, now = Date.now()) {
       prev = time
     }
   }
-  assert(total === cal.totalContributions, 'Calendar total does not match the daily counts')
+  assert(Number.isSafeInteger(cal.totalContributions) && cal.totalContributions >= 0, 'Invalid calendar total')
+  assert(days.length >= 365, 'Incomplete contribution year')
   assert(Math.abs(prev - Math.floor(now / DAY) * DAY) <= DAY, 'Unexpected calendar end date')
 
   // Keep the current partial week. Stop at GitHub's earliest available Sunday
@@ -55,6 +56,12 @@ function calendarFor(payload, owner, now = Date.now()) {
   const first = days.findIndex(day => new Date(day.date).getUTCDay() === 0)
   const window = days.slice(Math.max(first, days.length - wanted))
   assert(first >= 0 && (window.length === wanted || window.length === wanted - 7), 'Not enough weeks to draw the scan')
+
+  // When the calendar rolls over, GitHub's summary can still include the previous
+  // week. The renderer sums only the validated days shown in the scan.
+  if (total !== cal.totalContributions) {
+    console.warn(`GitHub summary: ${cal.totalContributions}. Daily sum: ${total}. Using the displayed days.`)
+  }
   return { user: owner, days: window }
 }
 
