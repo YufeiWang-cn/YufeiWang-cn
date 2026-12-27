@@ -7,15 +7,83 @@
 
 ## <img src="./assets/cap.svg" width="26" alt=""> About me
 
-I'm **Yufei Wang**, a master's student in Computer Science and Technology at **Beijing University of Technology (BJUT)** in Beijing, China.
+I'm **Yufei Wang**, a master's student in Computer Science and Technology at **Beijing University of Technology (BJUT)**. My research focuses on **hyperspectral image classification** in remote sensing.
 
-I study **hyperspectral image classification** in **remote sensing**. Each pixel captures light at many wavelengths. I use those patterns to tell trees, water and soil apart.
+I'm interested in **embodied AI** and **AI agents**, especially how robots use feedback from their surroundings to decide what to do next.
+
+## <img src="./assets/terminal.svg" width="26" alt=""> Selected projects
+
+<p>
+  <img src="./assets/agent.svg" align="left" width="48" alt="">
+  <strong><a href="https://github.com/YufeiWang-cn/career-task-agent">CareerTask Agent · 职行助手</a></strong> &nbsp; <code>Python</code><br>
+  A DeepSeek assistant for résumé feedback, mock interviews and local tasks you approve.
+</p>
+
+<p>
+  <img src="./assets/hex.svg" align="left" width="48" alt="">
+  <strong><a href="https://github.com/YufeiWang-cn/HexAxis">HexAxis · 纵横</a></strong> &nbsp; <code>JavaScript</code><br>
+  Play Hex against an AI or a friend, then replay the move that turned the game. <a href="https://yufeiwang-cn.github.io/HexAxis/">Play now ↗</a>
+</p>
+
+<p>
+  <img src="./assets/relay.svg" align="left" width="48" alt="">
+  <strong><a href="https://github.com/YufeiWang-cn/RelayDesk">RelayDesk · 投递沙箱</a></strong> &nbsp; <code>Spring Boot</code><br>
+  Simulate SMS, email and RCS campaigns locally, from approval to delivery and retries.
+</p>
+
+<p>
+  <img src="./assets/desktop.svg" align="left" width="48" alt="">
+  <strong><a href="https://github.com/YufeiWang-cn/bjut-yanxiaobei-codex-pet">YanXiaoBei · 燕小北</a></strong> &nbsp; <code>Electron</code><br>
+  A desktop pet that keeps Codex tasks, remaining quota and reset times in view.
+</p>
+
+## <img src="./assets/hex.svg" width="26" alt=""> Play Hex
+
+You're **Red**. Connect the top and bottom before Blue connects left to right. Stones connect along shared edges. **Can you win in one move?**
+
+<a href="https://yufeiwang-cn.github.io/HexAxis/?puzzle=1">
+  <picture>
+    <source media="(max-width: 740px) and (prefers-color-scheme: dark)" srcset="./assets/hex-small-night.svg">
+    <source media="(max-width: 740px)" srcset="./assets/hex-small-day.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hex-night.svg">
+    <img src="./assets/hex-day.svg" width="100%" alt="Play move 27 in HexAxis. Red runs from F1 to E4 and from D6 to C9. Blue reaches D5 from the left and F5 from the right. Choose 1 at E3, 2 at E5 or 3 at C7.">
+  </picture>
+</a>
+
+Pick a move below, [try the puzzle on the board](https://yufeiwang-cn.github.io/HexAxis/?puzzle=1) or [start a new game](https://yufeiwang-cn.github.io/HexAxis/).
+
+<details>
+<summary><strong>1</strong> &nbsp; Play E3</summary>
+
+**Blue wins next.** E3 reinforces the top group, but the gap below E4 stays open. Blue takes E5 to join D5 and F5.
+
+<a href="https://yufeiwang-cn.github.io/HexAxis/#pos=9.0.E4.F5.D6.D5.F2.C6.C8.G4.F3.H4.D7.B6.G2.E7.C5.B7.H5.G3.F6.B8.C9.A6.F1.I3.D4.E8.E3.E5"><img src="./assets/hex-e3.svg" width="410" alt="Blue connects the left and right edges through E5 after Red plays E3."></a>
+
+</details>
+
+<details>
+<summary><strong>2</strong> &nbsp; Play E5</summary>
+
+**Red wins!** E5 joins E4 to D6 and completes the path from top to bottom. It also blocks the one move Blue needed.
+
+<a href="https://yufeiwang-cn.github.io/HexAxis/#pos=9.0.E4.F5.D6.D5.F2.C6.C8.G4.F3.H4.D7.B6.G2.E7.C5.B7.H5.G3.F6.B8.C9.A6.F1.I3.D4.E8.E5"><img src="./assets/hex-e5.svg" width="410" alt="Red completes the winning chain from F1 to C9 through E5."></a>
+
+</details>
+
+<details>
+<summary><strong>3</strong> &nbsp; Play C7</summary>
+
+**Blue wins next.** C7 joins stones that already touch through D7. Blue can still take E5 to complete the horizontal chain.
+
+<a href="https://yufeiwang-cn.github.io/HexAxis/#pos=9.0.E4.F5.D6.D5.F2.C6.C8.G4.F3.H4.D7.B6.G2.E7.C5.B7.H5.G3.F6.B8.C9.A6.F1.I3.D4.E8.C7.E5"><img src="./assets/hex-c7.svg" width="410" alt="After Red plays C7, Blue wins by connecting D5 and F5 through E5."></a>
+
+</details>
 
 ## <img src="./assets/quiz-pad.svg" width="26" alt=""> Guess the pixel
 
 Three rounds of remote sensing. Open an answer for a hint or the solution.
 
-<details open>
+<details>
 <summary><strong>01 · The mystery pixel</strong></summary>
 
 Which surface best matches this spectrum?
@@ -123,20 +191,6 @@ A quarter leaves and three quarters water would reflect 14%. Pixel X is much clo
 </details>
 
 <sub>Illustrative data · <a href="https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/MTBS_Fire/data/baer/spectral_reflectivity_overview2.pdf#page=2">USGS spectral curves</a> · <a href="https://lpdaac.usgs.gov/documents/113/MOD44B_ATBD.pdf#page=65">Mixing model</a></sub>
-
-## <img src="./assets/terminal.svg" width="26" alt=""> Side projects
-
-<p>
-  <img src="./assets/desktop.svg" align="left" width="50" alt="">
-  <strong><a href="https://github.com/YufeiWang-cn/bjut-yanxiaobei-codex-pet">YanXiaoBei · 燕小北</a></strong> &nbsp; <code>WPF</code> <code>Electron</code><br>
-  A desktop pet that tracks Codex tasks and quota. <a href="https://github.com/YufeiWang-cn/bjut-yanxiaobei-codex-pet/blob/main/docs/PREVIEW.md">See it in action →</a>
-</p>
-
-<p>
-  <img src="./assets/agent.svg" align="left" width="50" alt="">
-  <strong><a href="https://github.com/YufeiWang-cn/agent">DeepSeek Agent</a></strong> &nbsp; <code>Python</code> <code>SQLite</code><br>
-  A command-line agent with memory and tools. <a href="https://github.com/YufeiWang-cn/agent/blob/master_wyf/docs/career.md">Résumé coach guide →</a>
-</p>
 
 ## <img src="./assets/satellite.svg" alt="" width="26"> Satellite scan
 

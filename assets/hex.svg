@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title" viewBox="0 0 24 24" width="48" height="48">
+<title id="title">Red and blue Hex stones</title>
+<g shape-rendering="crispEdges"><path fill="#112440" d="M7 0h2v1h-2ZM5 1h2v1h-2ZM9 1h2v1h-2ZM3 2h2v1h-2ZM11 2h2v1h-2ZM2 3h1v1h-1ZM13 3h1v1h-1ZM2 4h1v1h-1ZM13 4h1v1h-1ZM2 5h1v1h-1ZM13 5h1v1h-1ZM2 6h1v1h-1ZM12 6h3v1h-3ZM2 7h1v1h-1ZM10 7h3v1h-3ZM15 7h2v1h-2ZM2 8h1v1h-1ZM8 8h3v1h-3ZM17 8h2v1h-2ZM2 9h1v1h-1ZM6 9h3v1h-3ZM19 9h1v1h-1ZM2 10h1v1h-1ZM5 10h2v1h-2ZM20 10h1v1h-1ZM3 11h3v1h-3ZM21 11h1v1h-1ZM5 12h1v1h-1ZM21 12h1v1h-1ZM5 13h1v1h-1ZM21 13h1v1h-1ZM5 14h1v1h-1ZM21 14h1v1h-1ZM5 15h1v1h-1ZM21 15h1v1h-1ZM5 16h1v1h-1ZM21 16h1v1h-1ZM5 17h1v1h-1ZM21 17h1v1h-1ZM6 18h2v1h-2ZM19 18h2v1h-2ZM8 19h2v1h-2ZM17 19h2v1h-2ZM10 20h2v1h-2ZM15 20h2v1h-2ZM12 21h2v1h-2Z"/>
+<path fill="#ffb797" d="M7 1h2v1h-2ZM5 2h2v1h-2ZM9 2h2v1h-2ZM3 3h2v1h-2ZM11 3h2v1h-2ZM3 4h1v1h-1ZM3 5h1v1h-1ZM3 6h1v1h-1Z"/>
+<path fill="#fffded" d="M7 2h2v1h-2ZM5 3h2v1h-2ZM4 4h1v1h-1ZM14 8h1v1h-1ZM13 9h1v1h-1ZM10 10h3v1h-3ZM7 11h3v1h-3ZM7 12h1v1h-1Z"/>
+<path fill="#ff605f" d="M7 3h4v1h-4ZM5 4h8v1h-8ZM4 5h8v1h-8ZM4 6h7v1h-7ZM3 7h6v1h-6ZM3 8h4v1h-4ZM3 9h2v1h-2Z"/>
+<path fill="#af3657" d="M12 5h1v1h-1ZM11 6h1v1h-1ZM9 7h1v1h-1ZM7 8h1v1h-1ZM5 9h1v1h-1ZM3 10h2v1h-2Z"/>
+<path fill="#8cdafd" d="M13 7h2v1h-2ZM11 8h3v1h-3ZM15 8h2v1h-2ZM9 9h4v1h-4ZM17 9h2v1h-2ZM7 10h3v1h-3ZM6 11h1v1h-1ZM6 12h1v1h-1ZM6 13h1v1h-1ZM6 14h1v1h-1ZM6 15h1v1h-1ZM6 16h1v1h-1Z"/>
+<path fill="#52a4ef" d="M14 9h3v1h-3ZM13 10h7v1h-7ZM10 11h10v1h-10ZM8 12h12v1h-12ZM7 13h13v1h-13ZM7 14h12v1h-12ZM7 15h11v1h-11ZM7 16h10v1h-10ZM6 17h9v1h-9ZM8 18h4v1h-4Z"/>
+<path fill="#3c70a9" d="M20 11h1v1h-1ZM20 12h1v1h-1ZM20 13h1v1h-1ZM19 14h2v1h-2ZM18 15h3v1h-3ZM17 16h3v1h-3ZM15 17h3v1h-3ZM12 18h4v1h-4ZM10 19h4v1h-4Z"/>
+<path fill="#223d70" d="M20 16h1v1h-1ZM18 17h3v1h-3ZM16 18h3v1h-3ZM14 19h3v1h-3ZM12 20h3v1h-3Z"/></g>
+</svg>
