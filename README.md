@@ -24,29 +24,69 @@ I'm interested in **embodied AI** and **AI agents**, especially how robots use f
 
 ## <img src="./assets/terminal.svg" width="26" alt=""> Selected projects
 
-<p>
+<div>
   <img src="./assets/agent.svg" align="left" width="48" alt="">
-  <strong><a href="https://github.com/YufeiWang-cn/career-task-agent">CareerTask Agent · 职行助手</a></strong> &nbsp; <code>Python</code><br>
-  A DeepSeek assistant for résumé feedback, mock interviews and local tasks you approve.
-</p>
+  <strong><a href="https://github.com/YufeiWang-cn/career-task-agent">CareerTask Agent · 职行助手</a></strong> <code>Python</code><br>
+  <a href="https://github.com/YufeiWang-cn/career-task-agent/releases/latest"><img src="https://img.shields.io/github/v/release/YufeiWang-cn/career-task-agent?style=flat-square&amp;label=release&amp;labelColor=263653&amp;color=116d70" height="20" align="middle" alt="Latest CareerTask release"></a> <a href="https://github.com/YufeiWang-cn/career-task-agent/releases/latest">Download</a> · <a href="https://github.com/YufeiWang-cn/career-task-agent/blob/master_wyf/README.en.md">Guide</a><br>
+  A DeepSeek agent for résumé feedback, mock interviews and code review. It asks before editing files.
+</div>
+<details>
+<summary>Preview both workspaces</summary>
 
-<p>
-  <img src="./assets/hex.svg" align="left" width="48" alt="">
-  <strong><a href="https://github.com/YufeiWang-cn/HexAxis">HexAxis · 纵横</a></strong> &nbsp; <code>JavaScript</code><br>
-  Play Hex against an AI or a friend, then replay the move that turned the game. <a href="https://yufeiwang-cn.github.io/HexAxis/">Play now ↗</a>
-</p>
+<a href="https://github.com/YufeiWang-cn/career-task-agent/blob/master_wyf/README.en.md"><img src="https://raw.githubusercontent.com/YufeiWang-cn/career-task-agent/master_wyf/docs/images/hero-en.png" width="100%" alt="CareerTask Agent on Windows, macOS and Linux, with workspaces for job applications and code review."></a>
 
-<p>
-  <img src="./assets/relay.svg" align="left" width="48" alt="">
-  <strong><a href="https://github.com/YufeiWang-cn/RelayDesk">RelayDesk · 投递沙箱</a></strong> &nbsp; <code>Spring Boot</code><br>
-  Simulate SMS, email and RCS campaigns locally, from approval to delivery and retries.
-</p>
+[Choose an installer](https://github.com/YufeiWang-cn/career-task-agent/blob/master_wyf/docs/desktop-en.md#choose-an-installer) · The PySide6 desktop app uses your own DeepSeek API key.
 
-<p>
+</details>
+
+<div>
   <img src="./assets/desktop.svg" align="left" width="48" alt="">
-  <strong><a href="https://github.com/YufeiWang-cn/bjut-yanxiaobei-codex-pet">YanXiaoBei · 燕小北</a></strong> &nbsp; <code>Electron</code><br>
-  A desktop pet that keeps Codex tasks, remaining quota and reset times in view.
-</p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/yanxiaobei-wave.png">
+    <img src="./assets/yanxiaobei-wave.gif" align="right" width="42" alt="YanXiaoBei waving hello">
+  </picture>
+  <strong><a href="https://github.com/YufeiWang-cn/bjut-yanxiaobei-codex-pet">YanXiaoBei · 燕小北</a></strong> <code>Electron</code><br>
+  <a href="https://github.com/YufeiWang-cn/bjut-yanxiaobei-codex-pet/releases/latest"><img src="https://img.shields.io/github/v/release/YufeiWang-cn/bjut-yanxiaobei-codex-pet?style=flat-square&amp;label=release&amp;labelColor=263653&amp;color=116d70" height="20" align="middle" alt="Latest YanXiaoBei release"></a> <a href="https://github.com/YufeiWang-cn/bjut-yanxiaobei-codex-pet/releases/latest">Download</a> · <a href="https://github.com/YufeiWang-cn/bjut-yanxiaobei-codex-pet/blob/main/docs/README.en.md">Guide</a><br>
+  My little BJUT desktop pet shows Codex tasks, remaining quota and reset times at a glance.
+</div>
+<details>
+<summary>Preview YanXiaoBei on the desktop</summary>
+
+<a href="https://github.com/YufeiWang-cn/bjut-yanxiaobei-codex-pet/blob/main/docs/README.en.md"><img src="https://raw.githubusercontent.com/YufeiWang-cn/bjut-yanxiaobei-codex-pet/main/docs/images/desktop-banner-en.png" width="100%" alt="YanXiaoBei beside a Codex task and quota panel, with downloads for Windows, macOS and Linux."></a>
+
+[Windows, macOS and Linux](https://github.com/YufeiWang-cn/bjut-yanxiaobei-codex-pet/blob/main/docs/README.en.md#downloads) · [See the animations](https://github.com/YufeiWang-cn/bjut-yanxiaobei-codex-pet/blob/main/docs/PREVIEW.en.md#animations)
+
+</details>
+
+<div>
+  <img src="./assets/hex.svg" align="left" width="48" alt="">
+  <strong><a href="https://github.com/YufeiWang-cn/HexAxis">HexAxis · 纵横</a></strong> <code>JavaScript</code><br>
+  <a href="https://github.com/YufeiWang-cn/HexAxis/tags"><img src="https://img.shields.io/github/v/tag/YufeiWang-cn/HexAxis?style=flat-square&amp;label=tag&amp;labelColor=263653&amp;color=116d70&amp;sort=semver" height="19" align="middle" alt="Latest HexAxis version tag"></a> <a href="https://yufeiwang-cn.github.io/HexAxis/?lang=en">Play</a> · <a href="https://yufeiwang-cn.github.io/HexAxis/?lang=en&amp;puzzle=1">Puzzle</a> · <a href="https://yufeiwang-cn.github.io/HexAxis/?lang=en&amp;puzzle=1&amp;analysis=11">Replay</a><br>
+  Play Hex against an AI or a friend, then compare moves side by side to find the turning point.
+</div>
+<details>
+<summary>Preview the board · Puzzle spoiler</summary>
+
+<a href="https://yufeiwang-cn.github.io/HexAxis/?lang=en"><img src="https://raw.githubusercontent.com/YufeiWang-cn/HexAxis/main/docs/hero-en.png" width="100%" alt="HexAxis showing the winning red connection on a 9 by 9 board and the game review tools."></a>
+
+The AI uses alpha–beta search. [Explore a replay](https://yufeiwang-cn.github.io/HexAxis/?lang=en&amp;puzzle=1&amp;analysis=11) · [English guide and offline edition](https://github.com/YufeiWang-cn/HexAxis/blob/main/README.en.md)
+
+</details>
+
+<div>
+  <img src="./assets/relay.svg" align="left" width="48" alt="">
+  <strong><a href="https://github.com/YufeiWang-cn/RelayDesk">RelayDesk · 投递沙箱</a></strong> <code>Spring&nbsp;Boot</code><br>
+  <a href="https://github.com/YufeiWang-cn/RelayDesk/actions/workflows/verify.yml"><img src="https://img.shields.io/github/actions/workflow/status/YufeiWang-cn/RelayDesk/verify.yml?branch=main&amp;style=flat-square&amp;label=build&amp;labelColor=263653" height="20" align="middle" alt="RelayDesk build status"></a> <a href="https://github.com/YufeiWang-cn/RelayDesk/blob/main/README.en.md#start">Start</a> · <a href="https://github.com/YufeiWang-cn/RelayDesk/blob/main/README.en.md#try-a-five-recipient-delivery">Walkthrough</a><br>
+  Approve simulated SMS, email and RCS campaigns locally, then check receipts and retry failed messages.
+</div>
+<details>
+<summary>Preview the delivery dashboard</summary>
+
+<a href="https://github.com/YufeiWang-cn/RelayDesk/blob/main/README.en.md#try-a-five-recipient-delivery"><img src="https://raw.githubusercontent.com/YufeiWang-cn/RelayDesk/main/docs/images/hero-en.png" width="100%" alt="RelayDesk showing a local messaging campaign, task queue and delivery statistics."></a>
+
+This Spring Boot and Vue 3 demo shows three deliveries, one failure and one blocked ID. [Why does the batch say “Completed”?](https://github.com/YufeiWang-cn/RelayDesk/blob/main/README.en.md#try-a-five-recipient-delivery)
+
+</details>
 
 ## <img src="./assets/hex.svg" width="26" alt=""> Play Hex
 
