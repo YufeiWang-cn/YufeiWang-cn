@@ -1,0 +1,40 @@
+name: Beijing skyline
+
+on:
+  schedule:
+    # Check the wall clock on arrival, including after a delayed or skipped run.
+    - cron: '*/20 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/skyline.yml'
+      - 'skyline/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: beijing-skyline
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: >-
+      github.repository == 'YufeiWang-cn/YufeiWang-cn' &&
+      github.event.repository.visibility == 'public' &&
+      github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Test clock boundaries, artwork and reduced motion
+        run: node --test skyline/skyline.test.cjs
+      - name: Render and publish changed artwork
+        run: bash skyline/publish.sh
