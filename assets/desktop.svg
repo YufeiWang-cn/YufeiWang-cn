@@ -1,13 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 28 28" role="img" aria-label="">
-<title></title>
-
-<path fill="#ffdf77" d="M22 0h2v1h-2ZM23 1h1v1h-1ZM22 2h2v1h-2ZM19 3h9v1h-9ZM21 4h4v1h-4ZM22 5h2v1h-2ZM22 6h2v1h-2ZM8 10h2v1h-2ZM15 10h2v1h-2ZM7 11h4v1h-4ZM14 11h5v1h-5ZM6 12h13v1h-13ZM8 13h9v1h-9ZM9 14h7v1h-7ZM10 15h5v1h-5ZM11 16h3v1h-3ZM12 17h1v1h-1Z"/>
-<path fill="#ffb552" d="M22 1h1v1h-1ZM21 2h1v1h-1ZM24 2h1v1h-1ZM19 4h2v1h-2ZM25 4h2v1h-2ZM20 5h2v1h-2ZM24 5h1v1h-1ZM21 6h1v1h-1ZM24 6h1v1h-1ZM6 13h2v1h-2ZM17 13h2v1h-2ZM7 14h2v1h-2ZM16 14h2v1h-2ZM8 15h2v1h-2ZM15 15h2v1h-2ZM9 16h2v1h-2ZM14 16h2v1h-2ZM10 17h2v1h-2ZM13 17h2v1h-2ZM12 18h2v1h-2Z"/>
-<path fill="#112440" d="M2 3h17v1h-17ZM1 4h1v1h-1ZM0 5h1v1h-1ZM25 5h1v1h-1ZM0 6h1v1h-1ZM25 6h1v1h-1ZM0 7h1v1h-1ZM25 7h1v1h-1ZM0 8h1v1h-1ZM2 8h22v1h-22ZM25 8h1v1h-1ZM0 9h1v1h-1ZM2 9h1v1h-1ZM25 9h1v1h-1ZM0 10h1v1h-1ZM2 10h1v1h-1ZM25 10h1v1h-1ZM0 11h1v1h-1ZM2 11h1v1h-1ZM25 11h1v1h-1ZM0 12h1v1h-1ZM2 12h1v1h-1ZM25 12h1v1h-1ZM0 13h1v1h-1ZM2 13h1v1h-1ZM25 13h1v1h-1ZM0 14h1v1h-1ZM2 14h1v1h-1ZM25 14h1v1h-1ZM0 15h1v1h-1ZM2 15h1v1h-1ZM25 15h1v1h-1ZM0 16h1v1h-1ZM2 16h1v1h-1ZM25 16h1v1h-1ZM0 17h1v1h-1ZM2 17h1v1h-1ZM25 17h1v1h-1ZM0 18h1v1h-1ZM2 18h1v1h-1ZM25 18h1v1h-1ZM0 19h1v1h-1ZM2 19h1v1h-1ZM25 19h1v1h-1ZM0 20h1v1h-1ZM2 20h22v1h-22ZM25 20h1v1h-1ZM0 21h1v1h-1ZM25 21h1v1h-1ZM1 22h1v1h-1ZM24 22h1v1h-1ZM2 23h9v1h-9ZM15 23h9v1h-9ZM9 24h1v1h-1ZM16 24h1v1h-1ZM7 25h2v1h-2ZM17 25h2v1h-2ZM6 26h14v1h-14Z"/>
-<path fill="#8cdafd" d="M2 4h17v1h-17ZM1 5h1v1h-1ZM1 6h1v1h-1ZM4 6h1v1h-1ZM7 6h1v1h-1ZM10 6h1v1h-1ZM1 7h1v1h-1ZM1 8h1v1h-1ZM1 9h1v1h-1ZM1 10h1v1h-1ZM1 11h1v1h-1ZM1 12h1v1h-1ZM1 13h1v1h-1ZM1 14h1v1h-1ZM1 15h1v1h-1ZM1 16h1v1h-1ZM1 17h1v1h-1ZM1 18h1v1h-1ZM1 19h1v1h-1Z"/>
-<path fill="#fffded" d="M2 5h18v1h-18ZM2 6h1v1h-1ZM2 7h1v1h-1Z"/>
-<path fill="#52a4ef" d="M3 6h1v1h-1ZM5 6h2v1h-2ZM8 6h2v1h-2ZM11 6h10v1h-10ZM3 7h19v1h-19ZM23 9h1v1h-1ZM23 10h1v1h-1ZM23 11h1v1h-1ZM23 12h1v1h-1ZM23 13h1v1h-1ZM23 14h1v1h-1ZM23 15h1v1h-1ZM23 16h1v1h-1ZM23 17h1v1h-1ZM23 18h1v1h-1ZM23 19h1v1h-1ZM1 20h1v1h-1ZM1 21h18v1h-18Z"/>
-<path fill="#3c70a9" d="M22 7h3v1h-3ZM24 8h1v1h-1ZM24 9h1v1h-1ZM24 10h1v1h-1ZM24 11h1v1h-1ZM24 12h1v1h-1ZM24 13h1v1h-1ZM24 14h1v1h-1ZM24 15h1v1h-1ZM24 16h1v1h-1ZM24 17h1v1h-1ZM24 18h1v1h-1ZM24 19h1v1h-1ZM24 20h1v1h-1ZM24 21h1v1h-1ZM2 22h22v1h-22ZM11 23h4v1h-4ZM12 24h2v1h-2ZM9 25h8v1h-8Z"/>
-<path fill="#223d70" d="M3 9h20v1h-20ZM3 10h5v1h-5ZM10 10h5v1h-5ZM17 10h6v1h-6ZM3 11h4v1h-4ZM11 11h3v1h-3ZM19 11h4v1h-4ZM3 12h3v1h-3ZM19 12h4v1h-4ZM3 13h3v1h-3ZM19 13h4v1h-4ZM3 14h4v1h-4ZM18 14h5v1h-5ZM3 15h5v1h-5ZM17 15h6v1h-6ZM3 16h6v1h-6ZM16 16h7v1h-7ZM3 17h7v1h-7ZM15 17h8v1h-8ZM3 18h9v1h-9ZM14 18h9v1h-9ZM3 19h20v1h-20ZM10 24h2v1h-2ZM14 24h2v1h-2Z"/>
-<path fill="#56dbbd" d="M19 21h5v1h-5Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 48 48" shape-rendering="crispEdges" role="img" aria-labelledby="title">
+  <title id="title">YanXiaoBei · The BJUT desktop companion</title>
+  <defs>
+    <linearGradient id="screen" x2="0" y2="1"><stop offset="0%" stop-color="#37a4e7"/><stop offset="50%" stop-color="#63e1fc"/><stop offset="100%" stop-color="#b1fff1"/></linearGradient>
+    <linearGradient id="case" x2="0" y2="1"><stop offset="0%" stop-color="#f6eeff"/><stop offset="50%" stop-color="#c3bdff"/><stop offset="100%" stop-color="#8775e7"/></linearGradient>
+    <linearGradient id="feathers" x2="0" y2="1"><stop offset="0%" stop-color="#404f87"/><stop offset="50%" stop-color="#19254c"/><stop offset="100%" stop-color="#0c2747"/></linearGradient>
+    <linearGradient id="sky" x2="0" y2="1"><stop offset="0%" stop-color="#e8ffff"/><stop offset="50%" stop-color="#04c4e0"/><stop offset="100%" stop-color="#0684ab"/></linearGradient>
+    <linearGradient id="beak" x2="0" y2="1"><stop offset="0%" stop-color="#fff58e"/><stop offset="50%" stop-color="#ffbd32"/><stop offset="100%" stop-color="#fa751b"/></linearGradient>
+  </defs>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .rim { stroke: #6179b3; stroke-width: 2; paint-order: stroke }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .heart { animation: bob 6s steps(2) infinite }
+      @keyframes bob { 0%, 42%, 53%, 100% { transform: translateY(0) } 48% { transform: translateY(-2px) } }
+    }
+  </style>
+  <g class="monitor">
+    <path class="rim" fill="#152044" d="M12 40V41H11V42H10V44H11V45H12V46H36V45H37V44H38V42H37V41H36V40Z"/>
+    <rect x="17" y="35" width="14" height="7" fill="#152044"/>
+    <rect x="19" y="37" width="10" height="6" fill="#6765bf"/>
+    <rect x="19" y="39" width="7" height="3" fill="#9c90ec"/>
+    <path fill="#c4befc" d="M13 42V43H13V44H35V43H35V42Z"/>
+    <rect x="15" y="42" width="6" height="1" fill="#fff8ff"/>
+    <rect x="23" y="43" width="12" height="1" fill="#8272d0"/>
+    <path fill="#152044" d="M7 10V11H5V12H4V13H3V15H2V34H3V36H4V37H5V38H7V39H41V38H43V37H44V36H45V34H46V15H45V13H44V12H43V11H41V10Z"/>
+    <path fill="url(#case)" d="M7 12V13H5V15H4V34H5V36H7V37H41V36H43V34H44V15H43V13H41V12Z"/>
+    <rect x="6" y="12" width="34" height="1" fill="#ffffff"/>
+    <rect x="4" y="15" width="1" height="16" fill="#eeeaff"/>
+    <path fill="#25366a" d="M7 13V14H6V15H5V32H6V33H7V34H41V33H42V32H43V15H42V14H41V13Z"/>
+    <path fill="url(#screen)" d="M8 15V16H7V31H8V32H40V31H41V16H40V15Z"/>
+    <path fill="#80e8ff" d="M7 17H16V20H14V22H12V24H10V26H7ZM41 22H38V24H36V26H34V28H32V30H30V32H41Z"/>
+    <path fill="#ffffff" d="M7 29H9V27H13V29H16V32H7ZM34 27H36V25H39V27H41V32H34Z"/>
+    <rect x="6" y="35" width="6" height="1" fill="#5c58b0"/>
+    <rect x="14" y="35" width="1" height="1" fill="#5c58b0"/>
+    <path fill="#25366a" d="M35 34H41V36H35Z"/>
+    <rect x="36" y="34" width="4" height="1" fill="#52ffc8"/>
+  </g>
+  <g class="yanxiaobei">
+    <path fill="#152044" d="M13 32V29H15V27H32V29H34V32Z"/>
+    <rect x="16" y="28" width="15" height="4" fill="#069fb9"/>
+    <rect x="18" y="28" width="3" height="4" fill="#74ebff"/>
+    <rect x="27" y="28" width="3" height="4" fill="#74ebff"/>
+    <rect x="22" y="30" width="4" height="1" fill="#e4ffff"/>
+    <rect x="23" y="31" width="2" height="1" fill="#d7fffc"/>
+    <path class="rim" fill="#152044" d="M16 8H12V7H10V9H11V11H13V12H15Z"/>
+    <path class="rim" fill="#152044" d="M20 6V7H17V8H15V9H14V10H13V12H12V15H11V21H12V24H13V26H14V27H15V28H17V29H20V30H28V29H31V28H33V27H34V26H35V24H36V21H37V15H36V12H35V10H34V9H33V8H31V7H28V6Z"/>
+    <path fill="url(#feathers)" d="M20 8V9H17V10H16V11H15V12H14V15H13V21H14V24H15V25H16V26H17V27H20V28H28V27H31V26H32V25H33V24H34V21H35V15H34V12H33V11H32V10H31V9H28V8Z"/>
+    <path fill="#566a9c" d="M15 14V12H16V11H18V10H20V9H24V10H21V11H19V12H17V14Z"/>
+    <path fill="#152044" d="M22 8H25V5H27V3H29V1H35V2H37V4H38V8H37V10H33V9H31V6H33V5H35V7H36V4H34V3H30V4H29V6H28V9H26V10H22Z"/>
+    <path fill="#668acc" d="M25 8H26V5H28V3H30V4H29V6H28V8Z"/>
+    <path fill="#81bfea" d="M29 3V2H35V3H36V4H37V7H36V5H35V4H34V3Z"/>
+    <path fill="#c5ebff" d="M16 19V20H14V21H13V23H12V24H13V26H14V27H16V28H32V27H34V26H35V24H36V23H35V21H34V20H32V19Z"/>
+    <path fill="#ffffff" d="M18 14V15H16V16H15V18H14V22H15V24H16V25H18V26H20V25H22V24H23V22H24V18H23V16H22V15H20V14Z"/>
+    <path fill="#ffffff" d="M28 13V14H26V15H25V17H24V22H25V24H26V25H28V26H30V25H32V24H33V22H34V17H33V15H32V14H30V13Z"/>
+    <rect x="14" y="20" width="20" height="6" fill="#ffffff"/>
+    <rect x="17" y="26" width="14" height="1" fill="#ffffff"/>
+    <path fill="#9ad8ef" d="M15 26H18V27H29V26H33V27H32V28H16V27H15Z"/>
+    <path fill="#152044" d="M19 16V17H18V18H17V22H18V23H19V24H20V23H21V22H22V18H21V17H20V16Z"/>
+    <path fill="#152044" d="M28 15V16H27V17H26V21H27V22H28V23H29V22H30V21H31V17H30V16H29V15Z"/>
+    <rect x="18" y="21" width="3" height="2" fill="#068fac"/>
+    <rect x="27" y="20" width="3" height="2" fill="#068fac"/>
+    <rect x="18" y="17" width="2" height="2" fill="#ffffff"/>
+    <rect x="27" y="16" width="2" height="2" fill="#ffffff"/>
+    <rect x="14" y="23" width="3" height="2" fill="#ff948f"/>
+    <rect x="31" y="23" width="3" height="2" fill="#ff948f"/>
+    <path fill="#bf5115" d="M20 22H28V24H27V25H26V26H22V25H21V24H20Z"/>
+    <path fill="url(#beak)" d="M21 22H27V24H26V25H22V24H21Z"/>
+    <rect x="22" y="22" width="4" height="1" fill="#ffdf63"/>
+    <path fill="#152044" d="M12 28V29H11V30H10V33H11V34H12V35H15V34H16V33H17V30H16V29H15V28Z"/>
+    <path fill="#152044" d="M33 28V29H32V30H31V33H32V34H33V35H36V34H37V33H38V30H37V29H36V28Z"/>
+    <path fill="#34527a" d="M12 29V30H11V32H12V33H15V32H16V30H15V29Z"/>
+    <path fill="#34527a" d="M33 29V30H32V32H33V33H36V32H37V30H36V29Z"/>
+    <rect x="12" y="29" width="3" height="1" fill="#59759f"/>
+    <rect x="33" y="29" width="3" height="1" fill="#59759f"/>
+  </g>
+  <g class="heart">
+    <path class="rim" fill="#152044" d="M2 3H6V4H8V3H12V4H13V9H12V10H11V11H10V12H9V13H8V14H6V13H5V12H4V11H3V10H2V9H1V4H2Z"/>
+    <path fill="#ff5781" d="M3 5H6V6H8V5H11V9H10V10H9V11H8V12H6V11H5V10H4V9H3Z"/>
+    <rect x="3" y="5" width="3" height="3" fill="#ff8c99"/>
+    <rect x="4" y="5" width="2" height="2" fill="#ffc9ba"/>
+  </g>
 </svg>

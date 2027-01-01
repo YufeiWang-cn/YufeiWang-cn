@@ -1,12 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title" viewBox="0 0 24 24" width="48" height="48">
-<title id="title">Red and blue Hex stones</title>
-<g shape-rendering="crispEdges"><path fill="#112440" d="M7 0h2v1h-2ZM5 1h2v1h-2ZM9 1h2v1h-2ZM3 2h2v1h-2ZM11 2h2v1h-2ZM2 3h1v1h-1ZM13 3h1v1h-1ZM2 4h1v1h-1ZM13 4h1v1h-1ZM2 5h1v1h-1ZM13 5h1v1h-1ZM2 6h1v1h-1ZM12 6h3v1h-3ZM2 7h1v1h-1ZM10 7h3v1h-3ZM15 7h2v1h-2ZM2 8h1v1h-1ZM8 8h3v1h-3ZM17 8h2v1h-2ZM2 9h1v1h-1ZM6 9h3v1h-3ZM19 9h1v1h-1ZM2 10h1v1h-1ZM5 10h2v1h-2ZM20 10h1v1h-1ZM3 11h3v1h-3ZM21 11h1v1h-1ZM5 12h1v1h-1ZM21 12h1v1h-1ZM5 13h1v1h-1ZM21 13h1v1h-1ZM5 14h1v1h-1ZM21 14h1v1h-1ZM5 15h1v1h-1ZM21 15h1v1h-1ZM5 16h1v1h-1ZM21 16h1v1h-1ZM5 17h1v1h-1ZM21 17h1v1h-1ZM6 18h2v1h-2ZM19 18h2v1h-2ZM8 19h2v1h-2ZM17 19h2v1h-2ZM10 20h2v1h-2ZM15 20h2v1h-2ZM12 21h2v1h-2Z"/>
-<path fill="#ffb797" d="M7 1h2v1h-2ZM5 2h2v1h-2ZM9 2h2v1h-2ZM3 3h2v1h-2ZM11 3h2v1h-2ZM3 4h1v1h-1ZM3 5h1v1h-1ZM3 6h1v1h-1Z"/>
-<path fill="#fffded" d="M7 2h2v1h-2ZM5 3h2v1h-2ZM4 4h1v1h-1ZM14 8h1v1h-1ZM13 9h1v1h-1ZM10 10h3v1h-3ZM7 11h3v1h-3ZM7 12h1v1h-1Z"/>
-<path fill="#ff605f" d="M7 3h4v1h-4ZM5 4h8v1h-8ZM4 5h8v1h-8ZM4 6h7v1h-7ZM3 7h6v1h-6ZM3 8h4v1h-4ZM3 9h2v1h-2Z"/>
-<path fill="#af3657" d="M12 5h1v1h-1ZM11 6h1v1h-1ZM9 7h1v1h-1ZM7 8h1v1h-1ZM5 9h1v1h-1ZM3 10h2v1h-2Z"/>
-<path fill="#8cdafd" d="M13 7h2v1h-2ZM11 8h3v1h-3ZM15 8h2v1h-2ZM9 9h4v1h-4ZM17 9h2v1h-2ZM7 10h3v1h-3ZM6 11h1v1h-1ZM6 12h1v1h-1ZM6 13h1v1h-1ZM6 14h1v1h-1ZM6 15h1v1h-1ZM6 16h1v1h-1Z"/>
-<path fill="#52a4ef" d="M14 9h3v1h-3ZM13 10h7v1h-7ZM10 11h10v1h-10ZM8 12h12v1h-12ZM7 13h13v1h-13ZM7 14h12v1h-12ZM7 15h11v1h-11ZM7 16h10v1h-10ZM6 17h9v1h-9ZM8 18h4v1h-4Z"/>
-<path fill="#3c70a9" d="M20 11h1v1h-1ZM20 12h1v1h-1ZM20 13h1v1h-1ZM19 14h2v1h-2ZM18 15h3v1h-3ZM17 16h3v1h-3ZM15 17h3v1h-3ZM12 18h4v1h-4ZM10 19h4v1h-4Z"/>
-<path fill="#223d70" d="M20 16h1v1h-1ZM18 17h3v1h-3ZM16 18h3v1h-3ZM14 19h3v1h-3ZM12 20h3v1h-3Z"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 48 48" shape-rendering="crispEdges" role="img" aria-labelledby="title">
+  <title id="title">HexAxis · Interlocking red and blue tiles</title>
+  <defs>
+    <linearGradient id="red" x2="0" y2="1"><stop offset="0%" stop-color="#ffbd62"/><stop offset="33%" stop-color="#ff674f"/><stop offset="67%" stop-color="#ed3d48"/><stop offset="100%" stop-color="#be2041"/></linearGradient>
+    <linearGradient id="blue" x2="0" y2="1"><stop offset="0%" stop-color="#73f4ff"/><stop offset="33%" stop-color="#3eb5ff"/><stop offset="67%" stop-color="#3670ee"/><stop offset="100%" stop-color="#4734be"/></linearGradient>
+    <linearGradient id="top" x2="0" y2="1"><stop offset="0%" stop-color="#fff5b0"/><stop offset="100%" stop-color="#ff9060"/></linearGradient>
+    <linearGradient id="base" x2="0" y2="1"><stop offset="0%" stop-color="#3664d1"/><stop offset="100%" stop-color="#302388"/></linearGradient>
+  </defs>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .rim { stroke: #6179b3; stroke-width: 2; paint-order: stroke }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .shine { animation: glint 5s ease-in-out -2.5s infinite }
+      @keyframes glint { 0%, 74%, 89%, 100% { opacity:1 } 81% { opacity:.22 } }
+    }
+  </style>
+  <g class="red-stone">
+    <path class="rim" fill="#152044" d="M22 1H26V2H28V3H30V4H32V5H34V6H36V7H38V8H40V9H42V10H44V11H45V23H33V19H31V18H30V30H18V18H17V19H15V23H3V11H4V10H6V9H8V8H10V7H12V6H14V5H16V4H18V3H20V2H22Z"/>
+    <path fill="#98214f" d="M22 3H26V4H28V5H30V6H32V7H34V8H36V9H38V10H40V11H42V12H43V21H35V18H33V17H31V16H29V15H28V28H20V15H19V16H17V17H15V18H13V21H5V12H6V11H8V10H10V9H12V8H14V7H16V6H18V5H20V4H22Z"/>
+    <path fill="url(#red)" d="M22 3H26V4H28V5H30V6H32V7H34V8H36V9H38V10H40V11H42V12H43V18H35V15H33V14H31V13H29V12H28V25H20V12H19V13H17V14H15V15H13V18H5V12H6V11H8V10H10V9H12V8H14V7H16V6H18V5H20V4H22Z"/>
+    <path fill="url(#top)" d="M22 3H26V4H28V5H30V6H32V7H34V8H36V9H38V10H40V11H42V12H43V15H41V13H39V12H37V11H35V10H33V9H31V8H29V7H27V6H25V5H23V6H21V7H19V8H17V9H15V10H13V11H11V12H9V13H7V17H5V12H6V11H8V10H10V9H12V8H14V7H16V6H18V5H20V4H22Z"/>
+    <path fill="#ff784e" d="M20 12H22V24H26V25H20Z"/>
+    <rect x="5" y="18" width="3" height="2" fill="#ff846e"/>
+    <rect x="20" y="24" width="2" height="2" fill="#ffb38b"/>
+    <rect x="35" y="17" width="5" height="1" fill="#ff995f"/>
+    <path fill="#ffefce" d="M9 10H12V9H14V8H16V9H15V10H13V11H11V12H9Z"/>
+  </g>
+  <g class="blue-stone">
+    <path class="rim" fill="#152044" d="M3 24H17V32H19V33H21V34H23V35H25V34H27V33H29V32H31V24H45V37H43V38H41V39H39V40H37V41H35V42H33V43H31V44H29V45H27V46H25V47H23V46H21V45H19V44H17V43H15V42H13V41H11V40H9V39H7V38H5V37H3Z"/>
+    <path fill="url(#base)" d="M5 26H15V33H17V34H19V35H21V36H23V37H25V36H27V35H29V34H31V33H33V26H43V36H41V37H39V38H37V39H35V40H33V41H31V42H29V43H27V44H25V45H23V44H21V43H19V42H17V41H15V40H13V39H11V38H9V37H7V36H5Z"/>
+    <path fill="url(#blue)" d="M5 26H15V33H17V34H19V35H21V36H23V37H25V36H27V35H29V34H31V33H33V26H43V33H41V34H39V35H37V36H35V37H33V38H31V39H29V40H27V41H25V42H23V41H21V40H19V39H17V38H15V37H13V36H11V35H9V34H7V33H5Z"/>
+    <path fill="#bafaff" d="M5 26H15V28H7V33H5ZM33 26H43V28H35V33H33V34H31V33H33Z"/>
+    <path fill="#79ddff" d="M7 33H10V34H12V35H14V36H16V37H18V38H20V39H22V40H24V42H23V41H21V40H19V39H17V38H15V37H13V36H11V35H9V34H7Z"/>
+    <path fill="#3c68dc" d="M41 28H43V33H41V34H39V35H37V36H35V35H36V34H38V33H40V32H41Z"/>
+    <rect x="6" y="26" width="5" height="1" fill="#ffffff"/>
+    <rect x="6" y="27" width="2" height="3" fill="#ffffff"/>
+    <rect x="34" y="26" width="4" height="1" fill="#ffffff"/>
+    <rect x="23" y="42" width="2" height="2" fill="#457df5"/>
+  </g>
+  <g class="shine">
+    <g transform="translate(41 6)">
+      <path fill="#ffb331" d="M-1 -5H1V-2H2V-1H5V1H2V2H1V5H-1V2H-2V1H-5V-1H-2V-2H-1Z"/>
+      <path fill="#fff6a6" d="M-1 -2H1V-1H2V1H1V2H-1V1H-2V-1H-1Z"/>
+    </g>
+    <path fill="#40c8f2" d="M6 38H8V40H10V42H8V44H6V42H4V40H6Z"/>
+  </g>
 </svg>

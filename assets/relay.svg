@@ -1,17 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title" viewBox="0 0 24 24" width="48" height="48">
-<title id="title">Sealed message in a delivery tray</title>
-<g shape-rendering="crispEdges"><path fill="#112440" d="M18 0h2v1h-2ZM17 1h1v1h-1ZM20 1h1v1h-1ZM17 2h1v1h-1ZM20 2h1v1h-1ZM4 3h14v1h-14ZM20 3h3v1h-3ZM3 4h1v1h-1ZM16 4h1v1h-1ZM22 4h1v1h-1ZM3 5h1v1h-1ZM17 5h1v1h-1ZM20 5h2v1h-2ZM3 6h1v1h-1ZM17 6h3v1h-3ZM3 7h1v1h-1ZM18 7h1v1h-1ZM3 8h1v1h-1ZM18 8h1v1h-1ZM3 9h1v1h-1ZM18 9h1v1h-1ZM3 10h1v1h-1ZM18 10h1v1h-1ZM2 11h2v1h-2ZM18 11h2v1h-2ZM2 12h1v1h-1ZM19 12h1v1h-1ZM1 13h2v1h-2ZM19 13h2v1h-2ZM1 14h1v1h-1ZM7 14h7v1h-7ZM20 14h1v1h-1ZM1 15h1v1h-1ZM7 15h1v1h-1ZM13 15h1v1h-1ZM20 15h1v1h-1ZM1 16h1v1h-1ZM8 16h1v1h-1ZM12 16h1v1h-1ZM20 16h1v1h-1ZM1 17h1v1h-1ZM9 17h3v1h-3ZM20 17h1v1h-1ZM1 18h1v1h-1ZM20 18h1v1h-1ZM1 19h1v1h-1ZM20 19h1v1h-1ZM2 20h18v1h-18Z"/>
-<path fill="#ffdf77" d="M18 1h2v1h-2ZM18 2h2v1h-2ZM18 3h2v1h-2ZM18 4h4v1h-4Z"/>
-<path fill="#fffded" d="M4 4h12v1h-12ZM6 5h9v1h-9ZM16 5h1v1h-1ZM8 6h5v1h-5ZM9 7h3v1h-3ZM4 8h1v1h-1ZM16 8h2v1h-2ZM4 9h2v1h-2ZM14 9h4v1h-4ZM4 10h2v1h-2ZM9 10h2v1h-2ZM15 10h3v1h-3ZM7 11h6v1h-6ZM17 11h1v1h-1ZM6 12h8v1h-8Z"/>
-<path fill="#ffb552" d="M17 4h1v1h-1ZM18 5h2v1h-2Z"/>
-<path fill="#8cdafd" d="M4 5h1v1h-1ZM5 6h2v1h-2ZM14 6h2v1h-2ZM7 7h1v1h-1ZM13 7h1v1h-1ZM9 8h1v1h-1ZM11 8h1v1h-1ZM7 9h1v1h-1ZM12 9h1v1h-1ZM6 10h1v1h-1ZM13 10h1v1h-1ZM4 11h1v1h-1ZM15 11h1v1h-1ZM16 12h1v1h-1Z"/>
-<path fill="#badcf3" d="M5 5h1v1h-1ZM15 5h1v1h-1ZM7 6h1v1h-1ZM13 6h1v1h-1ZM16 6h1v1h-1ZM4 7h1v1h-1ZM8 7h1v1h-1ZM12 7h1v1h-1ZM16 7h2v1h-2ZM5 8h2v1h-2ZM10 8h1v1h-1ZM14 8h2v1h-2ZM6 9h1v1h-1ZM13 9h1v1h-1ZM8 10h1v1h-1ZM11 10h1v1h-1ZM14 10h1v1h-1ZM6 11h1v1h-1ZM13 11h1v1h-1ZM16 11h1v1h-1ZM5 12h1v1h-1ZM14 12h1v1h-1Z"/>
-<path fill="#52a4ef" d="M4 6h1v1h-1ZM5 7h2v1h-2ZM14 7h2v1h-2ZM7 8h2v1h-2ZM12 8h2v1h-2ZM8 9h4v1h-4ZM7 10h1v1h-1ZM12 10h1v1h-1ZM5 11h1v1h-1ZM14 11h1v1h-1ZM4 12h1v1h-1ZM15 12h1v1h-1ZM17 12h1v1h-1Z"/>
-<path fill="#3c70a9" d="M3 12h1v1h-1ZM18 12h1v1h-1ZM3 13h16v1h-16Z"/>
-<path fill="#8a70ec" d="M2 14h5v1h-5ZM14 14h6v1h-6ZM4 15h3v1h-3ZM14 15h3v1h-3ZM2 16h6v1h-6ZM13 16h7v1h-7ZM2 17h7v1h-7ZM12 17h7v1h-7Z"/>
-<path fill="#a9a7ff" d="M2 15h2v1h-2ZM17 15h3v1h-3Z"/>
-<path fill="#8ef5ce" d="M8 15h5v1h-5Z"/>
-<path fill="#56dbbd" d="M9 16h3v1h-3Z"/>
-<path fill="#6652b9" d="M19 17h1v1h-1ZM2 18h18v1h-18Z"/>
-<path fill="#223d70" d="M2 19h18v1h-18Z"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 48 48" shape-rendering="crispEdges" role="img" aria-labelledby="title">
+  <title id="title">RelayDesk · A paper plane launches from the outbox</title>
+  <defs>
+    <linearGradient id="plane" x2="0" y2="1"><stop offset="0%" stop-color="#ffec99"/><stop offset="33%" stop-color="#ff9e38"/><stop offset="67%" stop-color="#ff652d"/><stop offset="100%" stop-color="#ec3548"/></linearGradient>
+    <linearGradient id="fold" x2="0" y2="1"><stop offset="0%" stop-color="#fff99b"/><stop offset="50%" stop-color="#ffd25c"/><stop offset="100%" stop-color="#ff9041"/></linearGradient>
+    <linearGradient id="tray" x2="0" y2="1"><stop offset="0%" stop-color="#aea3ff"/><stop offset="50%" stop-color="#746af5"/><stop offset="100%" stop-color="#5044d3"/></linearGradient>
+    <linearGradient id="slit" x2="0" y2="1"><stop offset="0%" stop-color="#2d4081"/><stop offset="100%" stop-color="#211348"/></linearGradient>
+  </defs>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .rim { stroke: #6179b3; stroke-width: 2; paint-order: stroke }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .shine { animation: glint 5s ease-in-out -3.75s infinite }
+      @keyframes glint { 0%, 74%, 89%, 100% { opacity:1 } 81% { opacity:.22 } }
+    }
+  </style>
+  <g transform="translate(0 1)">
+    <g class="outbox">
+      <path class="rim" fill="#152044" d="M2 36H3V34H4V32H5V31H6V30H39V31H40V32H41V34H42V36H43V43H42V45H40V46H5V45H3V43H2Z"/>
+      <path fill="#a093ff" d="M4 35H5V33H6V32H38V33H39V35H40V38H4Z"/>
+      <path fill="#ebe9ff" d="M5 34H6V32H34V33H9V34Z"/>
+      <path fill="url(#slit)" d="M9 34H11V33H34V34H36V39H9Z"/>
+      <path fill="#152044" d="M3 34H16V35H17V36H18V37H27V36H28V35H29V34H42V43H3Z"/>
+      <path fill="url(#tray)" d="M4 36H15V37H16V38H17V39H28V38H29V37H30V36H41V43H40V44H5V43H4Z"/>
+      <path fill="#c1c6ff" d="M4 36H15V37H16V38H6V42H4ZM30 36H41V38H29V37H30Z"/>
+      <rect x="5" y="36" width="6" height="1" fill="#ffffff"/>
+      <rect x="38" y="38" width="3" height="5" fill="#503698"/>
+      <rect x="7" y="43" width="32" height="1" fill="#382b9b"/>
+      <rect x="17" y="39" width="11" height="3" fill="#1f2c65"/>
+      <rect x="19" y="39" width="7" height="2" fill="#6bffdf"/>
+      <rect x="19" y="39" width="3" height="1" fill="#cbfff9"/>
+    </g>
+  </g>
+  <g class="trails">
+    <path fill="#178be4" d="M2 17H10V19H2ZM5 21H13V23H5ZM3 12H7V14H3Z"/>
+    <path fill="#24cdde" d="M2 17H5V19H2ZM5 21H8V23H5Z"/>
+    <path fill="#78ecff" d="M7 27H9V25H12V27H10V29H7ZM24 28H26V26H28V28H27V30H24Z"/>
+  </g>
+  <g transform="translate(0 -1)">
+    <g class="paper-plane">
+      <path class="rim" fill="#152044" d="M44 2H47V7H46V10H45V13H44V16H43V19H42V22H41V25H40V28H39V30H35V29H32V28H29V27H26V26H25V27H24V28H23V29H22V30H17V23H16V21H14V20H12V19H10V18H9V15H10V14H13V13H16V12H19V11H22V10H25V9H28V8H31V7H34V6H37V5H40V4H43V3H44Z"/>
+      <path fill="#c83948" d="M19 19H27V24H24V25H23V26H22V27H21V28H19Z"/>
+      <path fill="url(#fold)" d="M12 16H14V15H17V14H20V13H23V12H26V11H29V10H32V9H35V8H38V7H41V6H44V8H42V11H36V14H32V17H28V20H18V19H16V18H14V17H12Z"/>
+      <path fill="url(#plane)" d="M22 22H24V21H25V20H27V19H28V18H30V17H31V16H33V15H34V14H36V13H37V12H39V11H40V10H41V9H42V8H43V7H44V10H43V13H42V16H41V19H40V22H39V25H38V28H35V27H32V26H29V25H26V24H23V23H22Z"/>
+      <path fill="#ffe6ad" d="M19 20H21V19H23V18H25V17H27V16H29V15H31V14H33V13H35V12H37V11H38V10H40V9H42V8H43V9H42V10H41V11H40V12H39V13H37V14H36V15H34V16H33V17H31V18H30V19H28V20H27V21H25V22H24V23H23V24H22V25H21V27H20V28H19Z"/>
+      <path fill="#ff4a2d" d="M19 20H21V19H23V18H25V17H27V16H29V15H31V14H33V13H35V12H37V11H39V12H38V13H36V14H35V15H33V16H31V17H30V18H28V19H26V20H24V21H22V22H20V24H19Z"/>
+      <path fill="#ffb664" d="M26 24H29V25H32V26H35V27H37V28H35V27H32V26H29V25H26Z"/>
+      <path fill="#fff9cf" d="M13 16H16V15H18V14H21V13H24V14H22V15H19V16H17V17H13ZM35 8H38V7H41V6H44V7H42V8H39V9H35Z"/>
+      <path fill="#fff398" d="M35 21H36V18H37V15H39V18H38V21H37V24H35Z"/>
+    </g>
+  </g>
+  <g class="shine">
+    <g transform="translate(11 7)">
+      <path fill="#ffb331" d="M-1 -5H1V-2H2V-1H5V1H2V2H1V5H-1V2H-2V1H-5V-1H-2V-2H-1Z"/>
+      <path fill="#fff6a6" d="M-1 -2H1V-1H2V1H1V2H-1V1H-2V-1H-1Z"/>
+    </g>
+  </g>
 </svg>

@@ -25,7 +25,7 @@ I'm interested in **embodied AI** and **AI agents**, especially how robots use f
 ## <img src="./assets/terminal.svg" width="26" alt=""> Selected projects
 
 <div>
-  <img src="./assets/agent.svg" align="left" width="48" alt="">
+  <img src="./assets/agent.svg" align="left" width="48" height="48" alt="">
   <strong><a href="https://github.com/YufeiWang-cn/career-task-agent">CareerTask Agent · 职行助手</a></strong> <code>Python</code><br>
   <a href="https://github.com/YufeiWang-cn/career-task-agent/releases/latest"><img src="https://img.shields.io/github/v/release/YufeiWang-cn/career-task-agent?style=flat-square&amp;label=release&amp;labelColor=263653&amp;color=116d70" height="20" align="middle" alt="Latest CareerTask release"></a> <a href="https://github.com/YufeiWang-cn/career-task-agent/releases/latest">Download</a> · <a href="https://github.com/YufeiWang-cn/career-task-agent/blob/master_wyf/README.en.md">Guide</a><br>
   A DeepSeek agent for résumé feedback, mock interviews and code review. It asks before editing files.
@@ -40,7 +40,7 @@ I'm interested in **embodied AI** and **AI agents**, especially how robots use f
 </details>
 
 <div>
-  <img src="./assets/desktop.svg" align="left" width="48" alt="">
+  <img src="./assets/desktop.svg" align="left" width="48" height="48" alt="">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/yanxiaobei-wave.png">
     <img src="./assets/yanxiaobei-wave.gif" align="right" width="42" alt="YanXiaoBei waving hello">
@@ -59,7 +59,7 @@ I'm interested in **embodied AI** and **AI agents**, especially how robots use f
 </details>
 
 <div>
-  <img src="./assets/hex.svg" align="left" width="48" alt="">
+  <img src="./assets/hex.svg" align="left" width="48" height="48" alt="">
   <strong><a href="https://github.com/YufeiWang-cn/HexAxis">HexAxis · 纵横</a></strong> <code>JavaScript</code><br>
   <a href="https://github.com/YufeiWang-cn/HexAxis/tags"><img src="https://img.shields.io/github/v/tag/YufeiWang-cn/HexAxis?style=flat-square&amp;label=tag&amp;labelColor=263653&amp;color=116d70&amp;sort=semver" height="19" align="middle" alt="Latest HexAxis version tag"></a> <a href="https://yufeiwang-cn.github.io/HexAxis/?lang=en">Play</a> · <a href="https://yufeiwang-cn.github.io/HexAxis/?lang=en&amp;puzzle=1">Puzzle</a> · <a href="https://yufeiwang-cn.github.io/HexAxis/?lang=en&amp;puzzle=1&amp;analysis=11">Replay</a><br>
   Play Hex against an AI or a friend, then compare moves side by side to find the turning point.
@@ -74,7 +74,7 @@ The AI uses alpha–beta search. [Explore a replay](https://yufeiwang-cn.github.
 </details>
 
 <div>
-  <img src="./assets/relay.svg" align="left" width="48" alt="">
+  <img src="./assets/relay.svg" align="left" width="48" height="48" alt="">
   <strong><a href="https://github.com/YufeiWang-cn/RelayDesk">RelayDesk · 投递沙箱</a></strong> <code>Spring&nbsp;Boot</code><br>
   <a href="https://github.com/YufeiWang-cn/RelayDesk/actions/workflows/verify.yml"><img src="https://img.shields.io/github/actions/workflow/status/YufeiWang-cn/RelayDesk/verify.yml?branch=main&amp;style=flat-square&amp;label=build&amp;labelColor=263653" height="20" align="middle" alt="RelayDesk build status"></a> <a href="https://github.com/YufeiWang-cn/RelayDesk/blob/main/README.en.md#start">Start</a> · <a href="https://github.com/YufeiWang-cn/RelayDesk/blob/main/README.en.md#try-a-five-recipient-delivery">Walkthrough</a><br>
   Approve simulated SMS, email and RCS campaigns locally, then check receipts and retry failed messages.
@@ -88,7 +88,7 @@ This Spring Boot and Vue 3 demo shows three deliveries, one failure and one bloc
 
 </details>
 
-## <img src="./assets/hex.svg" width="26" alt=""> Play Hex
+## <img src="./assets/hex.svg" width="26" height="26" alt=""> Play Hex
 
 You're **Red**. Connect the top and bottom before Blue connects left to right. Stones connect along shared edges. **Can you win in one move?**
 
