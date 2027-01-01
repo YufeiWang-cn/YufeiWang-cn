@@ -1,9 +1,20 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/beijing-night-still.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/beijing-day-still.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/beijing-night.svg">
-  <img src="./assets/beijing-day.svg" alt="Hello, world! I'm Yufei Wang. A satellite scans the Beijing skyline." width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/YufeiWang-cn/YufeiWang-cn/refs/heads/codex/beijing/current-still.svg">
+  <img src="https://raw.githubusercontent.com/YufeiWang-cn/YufeiWang-cn/refs/heads/codex/beijing/current.svg" alt="Hello, world! I'm Yufei Wang. A satellite passes over a pixel-art Beijing skyline that changes with the time and season." width="100%">
 </picture>
+
+<details>
+<summary><strong>One skyline, 16 scenes</strong> · This cover follows Beijing time</summary>
+
+Here’s a little piece of the city where I study. The same satellite passes over Beijing at **dawn** (05:00), by **day** (08:00), at **dusk** (17:00) and at **night** (19:00). All times are UTC+8.
+
+Look closely for spring blossoms, fireflies over the summer lotus pond and a full moon on autumn nights. Can you spot the little snowman in a red scarf?
+
+<a href="https://github.com/YufeiWang-cn/YufeiWang-cn/tree/codex/beijing"><img src="https://raw.githubusercontent.com/YufeiWang-cn/YufeiWang-cn/refs/heads/codex/beijing/seasons.svg" width="100%" alt="Four views of Beijing. Spring at dawn, summer in daylight, autumn at sunset and winter under the stars."></a>
+
+[Explore all 16 scenes](https://github.com/YufeiWang-cn/YufeiWang-cn/tree/codex/beijing) · [How the cover works](https://github.com/YufeiWang-cn/YufeiWang-cn/tree/main/skyline)
+
+</details>
 
 ## <img src="./assets/cap.svg" width="26" alt=""> About me
 

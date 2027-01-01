@@ -69,6 +69,9 @@ test('Publishing the same scene twice is a no-op, and the next phase replaces bo
   checkSVG(album)
   assert.doesNotMatch(album,/animation|@keyframes/)
   assert.equal((album.match(/<svg /g)||[]).length,5)
+  const links = [...read('README.md').matchAll(/src="\.\/([^"]+.svg)"/g)].map(m=>m[1])
+  assert.equal(new Set(links).size,16)
+  for (const link of links) checkSVG(read(link))
   const snapshot = fs.readdirSync(dir).sort().map(read)
   build(dir,new Date('2027-08-31T20:59:59Z'))
   assert.deepEqual(fs.readdirSync(dir).sort().map(read),snapshot)
@@ -76,4 +79,15 @@ test('Publishing the same scene twice is a no-op, and the next phase replaces bo
   assert.equal(read('current.svg'),read('autumn-dawn.svg'))
   assert.equal(read('current-still.svg'),still(read('current.svg')))
   assert.equal(read('seasons.svg'),album)
+})
+
+test('The profile uses the published scene and its accessible fallback in every theme', () => {
+  const readme = fs.readFileSync(path.join(__dirname,'..','README.md'),'utf8')
+  const banner = readme.split('</picture>')[0]
+  const branch = 'https://raw.githubusercontent.com/YufeiWang-cn/YufeiWang-cn/refs/heads/codex/beijing/'
+  assert.ok(banner.includes('media="(prefers-reduced-motion: reduce)" srcset="'+branch+'current-still.svg"'))
+  assert.ok(banner.includes('src="'+branch+'current.svg"'))
+  assert.doesNotMatch(banner,/prefers-color-scheme/)
+  assert.ok(readme.includes('src="'+branch+'seasons.svg"'))
+  assert.ok(readme.includes('https://github.com/YufeiWang-cn/YufeiWang-cn/tree/codex/beijing'))
 })

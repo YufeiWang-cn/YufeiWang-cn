@@ -21,6 +21,6 @@ Open `skyline-output/current.svg` for the current view, `current-still.svg` for 
 
 `render.cjs` layers the atmosphere, satellite, buildings, water and foreground. The pixel art uses fixed seeds so the same scene produces identical SVG content. Animations respect reduced motion.
 
-[GitHub Actions](../.github/workflows/skyline.yml) checks every 20 minutes and on changes to this directory. `publish.sh` writes only to the generated branch `codex/beijing`, skipping unchanged output. Queuing and image caches can delay a switch. Refresh an open profile to see the latest image.
+[GitHub Actions](../.github/workflows/skyline.yml) checks every 20 minutes and when the profile README, the artwork code or the workflow changes. `publish.sh` writes only to the generated branch `codex/beijing`, skipping unchanged output. Queuing and image caches can delay a switch. Refresh an open profile to see the latest image.
 
 The daily satellite contribution scan has a separate workflow and writes only its own files on `main`.
